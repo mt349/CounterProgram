@@ -1,0 +1,25 @@
+body{
+  text-align: center;
+  font-family: 'Franklin Gothic Medium';
+  font-size: 1em;
+   padding: 1ex;
+   background-color: cornsilk;
+}
+
+#myh1{
+  font-size: 20px;
+}
+
+
+.button{
+  color: black;
+  background-color: darkolivegreen;
+  font-size: 20px;
+
+}
+
+#score{
+  font-size:100px ;
+  
+}
+
